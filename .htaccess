@@ -1,0 +1,8 @@
+# Die iPhone-App (Version 1.1) fragt mindestversion.json ab und braucht dafür die Erlaubnis für fremde Herkunft (CORS).
+# Ohne das Modul mod_headers wird die Datei einfach ignoriert, die Seite läuft normal weiter.
+<IfModule mod_headers.c>
+  <Files "mindestversion.json">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "no-cache"
+  </Files>
+</IfModule>
