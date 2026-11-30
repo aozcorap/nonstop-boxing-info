@@ -10,7 +10,9 @@ Statische Seite für www.nonstop-boxing.de (kein Build, kein Server nötig). Ref
 
 **Für die iPhone-App:** `mindestversion.json` (Version, ab der die App keinen Update-Hinweis zeigt) und `.htaccess` (erlaubt der App den Abruf) gehören mit auf den Server. Soll die App zum Update auffordern, erhöht man `min` in der Datei.
 
-**Zip bauen:** `zip -r nonstop-boxing-info.zip . -x '.git/*' '.gitignore' '.DS_Store' '*/.DS_Store' 'README.md' 'nonstop-boxing-info.zip'`
+**Fassung 1.2:** Im Ordner `fassung-1.2/` liegen die Seiten mit Preisen, Paketen und Werbung (Stand vor 1.1). Mit Version 1.2 die Dateien von dort zurück ins Hauptverzeichnis kopieren (der Ordner kommt nicht ins Zip). Dann Datenschutz und Nutzungsbedingungen noch einmal prüfen.
+
+**Zip bauen:** `zip -r nonstop-boxing-info.zip . -x '.git/*' '.gitignore' '.DS_Store' '*/.DS_Store' 'README.md' 'nonstop-boxing-info.zip' 'fassung-1.2/*'`
 
 **Vorschau lokal:** `python3 -m http.server 8150` in diesem Ordner, dann `http://localhost:8150/`.
 
