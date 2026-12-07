@@ -1,6 +1,6 @@
 # Nonstop Boxing – Info-Seite
 
-Statische Seite für www.nonstop-boxing.de (kein Build, kein Server nötig). Referenzseite für die Store-Version 1.1.
+Statische Seite für www.nonstop-boxing.de (kein Build, kein Server nötig). Referenzseite für die Store-Version 1.4 (Jahresabo, Werbung, Vereinspakete). Der Ordner `fassung-1.2/` ist überholt.
 
 - `index.html`: Startseite. `fuer-boxer.html`, `fuer-trainer.html`, `preise.html`, `fragen.html`, `warum-dieser-plan.html`: Inhalt
 - `impressum.html`, `datenschutz.html`, `nutzungsbedingungen.html`: Pflichtseiten
